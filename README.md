@@ -146,7 +146,7 @@ More in [`docs/architecture.md`](docs/architecture.md).
 
 | Document | Contents |
 |----------|----------|
-| [`CHANGELOG.md`](CHANGELOG.md) | What changed up to 2.0.0. Later versions are described in [Releases](https://github.com/LucasTameirao/DI2-split-screen-mod/releases) |
+| [`CHANGELOG.md`](CHANGELOG.md) | What is in 1.0.0. Later versions are described in [Releases](https://github.com/LucasTameirao/DI2-split-screen-mod/releases) |
 | [`docs/architecture.md`](docs/architecture.md) | How the mod is organized |
 
 ## Building from source
@@ -168,9 +168,9 @@ publishes the release by itself:
 
 | Branch | Use it for | Version |
 |--------|------------|---------|
-| `fix/...` | bug fix | 2.0.0 → 2.0.**1** |
-| `feat/...` | new feature | 2.0.0 → 2.**1**.0 |
-| `major/...` | big update | 2.0.0 → **3**.0.0 |
+| `fix/...` | bug fix | 1.0.0 → 1.0.**1** |
+| `feat/...` | new feature | 1.0.0 → 1.**1**.0 |
+| `major/...` | big update | 1.0.0 → **2**.0.0 |
 | `chore/...` | documentation, housekeeping | no build, no release |
 
 Every pull request that is not `chore/` also gets a test DLL, in the *Build* run → *Artifacts*. The release text comes from the
@@ -340,7 +340,7 @@ Mais em [`docs/architecture.md`](docs/architecture.md#portugues).
 
 | Documento | Conteúdo |
 |-----------|----------|
-| [`CHANGELOG.md`](CHANGELOG.md#portugues) | O que mudou até a 2.0.0. As versões seguintes estão descritas em [Releases](https://github.com/LucasTameirao/DI2-split-screen-mod/releases) |
+| [`CHANGELOG.md`](CHANGELOG.md#portugues) | O que há na 1.0.0. As versões seguintes estão descritas em [Releases](https://github.com/LucasTameirao/DI2-split-screen-mod/releases) |
 | [`docs/architecture.md`](docs/architecture.md#portugues) | Como o mod é organizado |
 
 ## Compilar a partir do código
@@ -362,9 +362,9 @@ DLL e publica a release sozinho:
 
 | Branch | Para quê | Versão |
 |--------|----------|--------|
-| `fix/...` | correção de bug | 2.0.0 → 2.0.**1** |
-| `feat/...` | novidade | 2.0.0 → 2.**1**.0 |
-| `major/...` | grande atualização | 2.0.0 → **3**.0.0 |
+| `fix/...` | correção de bug | 1.0.0 → 1.0.**1** |
+| `feat/...` | novidade | 1.0.0 → 1.**1**.0 |
+| `major/...` | grande atualização | 1.0.0 → **2**.0.0 |
 | `chore/...` | documentação, organização | não compila nem gera release |
 
 Todo pull request que não seja `chore/` também ganha uma DLL de teste, na execução *Build* → *Artifacts*. O texto da release vem da
